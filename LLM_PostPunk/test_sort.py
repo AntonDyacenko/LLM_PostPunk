@@ -1,7 +1,8 @@
-from bubble_sort import bubble_sort
+import os
 
-if __name__ == "__main__":
-    array = [64, 34, 25, 12, 22, 11, 90]
-    print("Исходный массив:", array)
-    sorted_array = bubble_sort(array)
-    print("Отсортированный массив:", sorted_array)
+api_token = os.getenv('API_YaDisk')
+
+if api_token:
+    print("API Token найден!")
+else:
+    print("API Token не установлен в переменных окружения.")
